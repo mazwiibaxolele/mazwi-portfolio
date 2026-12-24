@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mazwiibaxolele.github.io/mazwi-portfolio/sitemap.xml

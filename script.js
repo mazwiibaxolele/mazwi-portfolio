@@ -12,7 +12,8 @@ const PROJECTS = [
     problem: 'Students usually measure their productivity by "hours spent studying" instead of actual effectiveness. They use a bunch of disconnected tools: a timer app for focus, a spreadsheet for grades, and a notebook for planning. As a result, they study blindly, unable to see if their 5 hours of "re-reading notes" actually translated into a better test score than 2 hours of "active recall." This leads to burnout, wasted time, and lower-than-expected marks.',
     approach: 'StudyPulse bridges the gap between effort and results. We built a single, unified platform that combines three core pillars: Focus & Execution (smart Pomodoro timer), Grade Tracking (robust marks dashboard), and AI-Driven Insights (analyzes habits and tells them exactly what is working and what isn\'t).',
     outcome: 'The Aim: To transform studying from a blind grind into a data-driven, highly optimized process so students can study less, score higher, and maintain a healthy balance. As someone who wants to be a data scientist in future, the better way to use data is now.',
-    github: 'https://github.com/mazwiibaxolele/StudyPulse',
+    // Private repo: omit broken 404 GitHub link until public
+    github: null,
     // Land on the public timer, not the sign-in page
     appLink: 'https://study-pulse-liard.vercel.app/',
     image: 'images/proj-studypulse.png',
@@ -223,7 +224,7 @@ function initReveal() {
     });
   }, { threshold: 0.1, rootMargin: '0px 0px -20px 0px' });
 
-  qsa('.reveal').forEach(el => revealObserver.observe(el));
+  qsa('.reveal:not(.is-visible)').forEach(el => revealObserver.observe(el));
 }
 
 function initTypewriter() {
@@ -236,8 +237,9 @@ function initTypewriter() {
   const text = "hello, Baxolele here";
   let i = 0;
 
-  // Respect reduced-motion: show everything instantly, no typing animation
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // Respect reduced-motion or direct deep-link to a non-home section
+  const homeActive = qs('#home')?.classList.contains('active');
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !homeActive) {
     target.textContent = text;
     qsa('.reveal-after-type').forEach(el => el.classList.add('is-visible'));
     initReveal();
@@ -587,7 +589,7 @@ function openProject(id) {
     
     <div class="pd-links">
       ${proj.appLink ? `<a href="${proj.appLink}" target="_blank" rel="noopener noreferrer" class="btn-primary">View Live App</a>` : ''}
-      <a href="${proj.github}" target="_blank" rel="noopener noreferrer" class="btn-primary">View GitHub</a>
+      ${proj.github ? `<a href="${proj.github}" target="_blank" rel="noopener noreferrer" class="btn-primary">View GitHub</a>` : ''}
     </div>
   `;
 
