@@ -5,22 +5,6 @@
 ───────────────────────────────────────────────────── */
 const PROJECTS = [
   {
-    id: 4,
-    title: 'StudyPulse Timer (Vibecoded)',
-    summary: 'A premium, AI-integrated study timer built with Antigravity. Designed to provide a valuable, intelligent study session.',
-    tools: ['Antigravity', 'AI Integration', 'Vibecoding', 'UI/UX'],
-    problem: 'Students usually measure their productivity by "hours spent studying" instead of actual effectiveness. They use a bunch of disconnected tools: a timer app for focus, a spreadsheet for grades, and a notebook for planning. As a result, they study blindly, unable to see if their 5 hours of "re-reading notes" actually translated into a better test score than 2 hours of "active recall." This leads to burnout, wasted time, and lower-than-expected marks.',
-    approach: 'StudyPulse bridges the gap between effort and results. We built a single, unified platform that combines three core pillars: Focus & Execution (smart Pomodoro timer), Grade Tracking (robust marks dashboard), and AI-Driven Insights (analyzes habits and tells them exactly what is working and what isn\'t).',
-    outcome: 'The Aim: To transform studying from a blind grind into a data-driven, highly optimized process so students can study less, score higher, and maintain a healthy balance. As someone who wants to be a data scientist in future, the better way to use data is now.',
-    // Private repo: omit broken 404 GitHub link until public
-    github: null,
-    // Land on the public timer, not the sign-in page
-    appLink: 'https://study-pulse-liard.vercel.app/',
-    image: 'images/proj-studypulse.png',
-    tag: 'Full-stack app',
-    result: 'Live AI study app',
-  },
-  {
     id: 1,
     title: 'Customer Retention & Churn Analysis',
     summary: 'Analysed 7,032 telecom customers to identify churn patterns. Found a 26.58% overall churn rate, 42.71% churn among month-to-month contract customers, and 47.68% of new customers leaving within year one.',
@@ -58,19 +42,6 @@ const PROJECTS = [
     image: 'images/proj-sales.png',
     tag: 'BI dashboard',
     result: '$2.30M sales analysed',
-  },
-  {
-    id: 5,
-    title: 'Tech Trends & Demographics Capstone',
-    summary: 'End-to-end data analytics lifecycle on the Stack Overflow Developer Survey — from API collection and web scraping to data wrangling, statistical EDA, and an executive dashboard.',
-    tools: ['Python', 'Pandas', 'NumPy', 'SQL', 'Web Scraping', 'Matplotlib', 'Seaborn'],
-    problem: 'Technology teams and consulting firms need clear, evidence-based visibility into which languages, databases, and tools developers actively use versus want to adopt next, rather than relying on hype.',
-    approach: 'Collected survey and job-market data via APIs and Python web scraping, cleaned missing values and duplicates, normalized distributions, performed statistical EDA (correlations, outliers, demographics), and built an executive visual dashboard.',
-    outcome: 'Delivered a full reproducible analytics pipeline and stakeholder dashboard surfacing top current and emerging technology stacks to guide hiring and upskilling decisions.',
-    github: 'https://github.com/mazwiibaxolele/capstone-data-analytics',
-    image: 'images/proj-capstone.png',
-    tag: 'Data analytics',
-    result: 'Full API-to-dashboard pipeline',
   }
 ];
 
