@@ -58,6 +58,19 @@ const PROJECTS = [
     image: 'images/proj-sales.png',
     tag: 'BI dashboard',
     result: '$2.30M sales analysed',
+  },
+  {
+    id: 5,
+    title: 'Tech Trends & Demographics Capstone',
+    summary: 'End-to-end data analytics lifecycle on the Stack Overflow Developer Survey — from API collection and web scraping to data wrangling, statistical EDA, and an executive dashboard.',
+    tools: ['Python', 'Pandas', 'NumPy', 'SQL', 'Web Scraping', 'Matplotlib', 'Seaborn'],
+    problem: 'Technology teams and consulting firms need clear, evidence-based visibility into which languages, databases, and tools developers actively use versus want to adopt next, rather than relying on hype.',
+    approach: 'Collected survey and job-market data via APIs and Python web scraping, cleaned missing values and duplicates, normalized distributions, performed statistical EDA (correlations, outliers, demographics), and built an executive visual dashboard.',
+    outcome: 'Delivered a full reproducible analytics pipeline and stakeholder dashboard surfacing top current and emerging technology stacks to guide hiring and upskilling decisions.',
+    github: 'https://github.com/mazwiibaxolele/capstone-data-analytics',
+    image: 'images/proj-capstone.png',
+    tag: 'Data analytics',
+    result: 'Full API-to-dashboard pipeline',
   }
 ];
 
@@ -65,7 +78,7 @@ const EXPERIENCES = [
   {
     role: 'Mentor',
     org: 'WITS School of Construction Economics and Management',
-    period: 'Apr 2026 - Present',
+    period: 'Apr 2026 - Oct 2026',
     desc: 'Mentoring students within the Construction Economics and Management faculty at Wits, supporting their academic development and professional preparation.',
     skills: ['Mentoring', 'Academic Support', 'Construction Economics']
   },
@@ -136,6 +149,13 @@ const CERTIFICATIONS = [
     link: 'documents/civic-leadership-programme-transcript.pdf'
   },
   {
+    title: 'AI Skills Fest 2026',
+    issuer: 'Microsoft',
+    detail: 'Issued June 2026',
+    verifyLabel: 'Verify badge (Credly)',
+    link: 'https://www.credly.com/badges/99cf29eb-9e0d-4570-9cf3-c64e1684ba92/linked_in_profile'
+  },
+  {
     title: 'Data Analyst Associate',
     issuer: 'DataCamp',
     credentialId: 'DAA0017949742800',
@@ -146,6 +166,13 @@ const CERTIFICATIONS = [
     issuer: 'DataCamp',
     credentialId: 'DEA0011274287496',
     link: 'https://www.datacamp.com/certificate/DEA0011274287496'
+  },
+  {
+    title: 'Professional Foundations',
+    issuer: 'ALX Africa',
+    detail: 'Issued February 2026',
+    verifyLabel: 'Verify certificate',
+    link: 'https://savanna.alxafrica.com/certificates/3z2JCsx5Fy'
   },
   {
     title: 'IBM Data Analyst Professional',
@@ -518,6 +545,18 @@ function renderCerts() {
         'aria-label': `${cert.downloadLabel} for ${cert.title}`
       }, cert.downloadLabel));
       card.appendChild(downloadContainer);
+    }
+
+    if (cert.verifyLabel && cert.link && !cert.credentialId) {
+      const verifyContainer = createEl('div', { className: 'cert-cred' });
+      verifyContainer.appendChild(createEl('a', {
+        className: 'cert-cred-link',
+        href: cert.link,
+        target: '_blank',
+        rel: 'noopener noreferrer',
+        html: `${cert.verifyLabel} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>`
+      }));
+      card.appendChild(verifyContainer);
     }
 
     if (cert.credentialId) {

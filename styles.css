@@ -107,6 +107,7 @@ body {
   background-color: var(--bg-color);
   color: var(--text-primary);
   line-height: 1.6;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
@@ -481,8 +482,8 @@ button:focus-visible,
 .photo-fan:hover .img-3 { transform: translateX(50px) rotate(5deg); }
 .photo-fan:hover .img-4 { transform: translateX(140px) rotate(15deg); }
 
-/* Story & Education */
-.about-story, .about-education {
+/* Story, Education & Skills */
+.about-story, .about-education, .about-skills {
   margin-bottom: 40px;
   padding: 30px;
   background: var(--bg-secondary);
@@ -490,10 +491,25 @@ button:focus-visible,
   border-radius: var(--radius);
 }
 
-.about-story h3, .about-education h3 {
+.about-story h3, .about-education h3, .about-skills h3 {
   font-size: 1.25rem;
   margin-bottom: 16px;
   color: var(--text-primary);
+}
+
+.skills-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.skill-group-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: 10px;
 }
 
 .about-story p {
@@ -1007,7 +1023,7 @@ button:focus-visible,
     flex-direction: column;
   }
   .photo-fan {
-    transform: scale(0.8);
+    transform: scale(0.68);
   }
   .hero-title {
     font-size: 1.75rem; /* keeps the headline and CV button on one line */
@@ -1211,8 +1227,8 @@ button:focus-visible,
 }
 .project-item .tl-skills { margin-top: 2px; }
 
-/* Cards: about / education / certs elevation */
-.about-story, .about-education { border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+/* Cards: about / education / skills / certs elevation */
+.about-story, .about-education, .about-skills { border-radius: var(--radius); box-shadow: var(--shadow-sm); }
 .cert-card { border-radius: var(--radius); transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease; }
 .cert-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--border-hover); }
 .cert-title { letter-spacing: -0.01em; }
