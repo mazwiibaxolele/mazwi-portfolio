@@ -7,11 +7,11 @@ const PROJECTS = [
   {
     id: 1,
     title: 'Customer Retention & Churn Analysis',
-    summary: 'Analysed 7,032 telecom customers to identify churn patterns. Found a 26.58% overall churn rate, 42.71% churn among month-to-month contract customers, and 47.68% of new customers leaving within year one.',
-    tools: ['Python', 'pandas', 'matplotlib', 'seaborn', 'MySQL', 'Power BI'],
-    problem: 'A telecommunications company was experiencing elevated customer churn without a clear understanding of which customer segments were most at risk or why they were leaving. Decisions around retention were being made without data support.',
-    approach: 'Pulled and cleaned a dataset of 7,032 customers using pandas. Conducted exploratory data analysis to segment customers by contract type, tenure, and service usage. Built visualisations in matplotlib and seaborn, and modelled churn predictors. Imported into MySQL for structured querying and built a Power BI dashboard for business reporting.',
-    outcome: 'Identified a 26.58% overall churn rate. Discovered that 42.71% of month-to-month contract customers churned, and that 47.68% of new customers left within their first year, pointing to an onboarding and early-retention problem.',
+    summary: 'Analysed 7,032 telecom customers in Python, MySQL, and Power BI. Found a 26.58% overall churn rate, 42.71% churn on month-to-month contracts, and 47.68% of new customers leaving in year one.',
+    tools: ['Python', 'Pandas', 'Matplotlib', 'Seaborn', 'MySQL', 'Power BI'],
+    problem: 'A telecoms company was losing customers without knowing which groups were most at risk or when they were leaving. Retention decisions were being made without solid numbers behind them.',
+    approach: 'Cleaned and explored a dataset of 7,032 customers in Python using Pandas, then segmented churn by contract type, tenure, and service usage. Built visualisations in Matplotlib and Seaborn, loaded the data into MySQL for structured queries, and put together an interactive Power BI dashboard for reporting.',
+    outcome: 'Found a 26.58% overall churn rate, with 42.71% churn among month-to-month customers and 47.68% of new customers leaving within their first year. That pointed straight to an onboarding and early-retention gap.',
     github: 'https://github.com/mazwiibaxolele/Telco-Customer-Churn-Analysis',
     image: 'images/proj-telco.png',
     tag: 'Data analysis',
@@ -19,25 +19,53 @@ const PROJECTS = [
   },
   {
     id: 2,
+    title: 'E-Commerce Funnel & Revenue Analysis',
+    summary: 'Analysed a 30-day event-level e-commerce funnel in Google BigQuery SQL from page view to purchase. Found ~17% overall conversion, ~80% checkout completion, email out-converting social, and zero repeat purchases.',
+    tools: ['Google BigQuery', 'SQL', 'Funnel Analysis', 'Revenue Analytics'],
+    problem: 'An online store needed to see where shoppers were dropping off, which traffic channels actually brought paying buyers, and whether customers were coming back after their first order.',
+    approach: 'Worked directly in Google BigQuery using six SQL scripts over event-level data (page views, add-to-cart, checkout starts, payment info, and purchases). Calculated stage-by-stage drop-off, split conversion by traffic source, measured average order value and revenue per visitor, and checked time-to-conversion and repeat buying.',
+    outcome: 'Showed that checkout was already working well (~80% completion) and overall conversion sat around 17%, while email out-converted social despite lower traffic. The real gap was zero repeat purchases in the 30-day window, showing that post-purchase retention mattered more than redesigning checkout.',
+    github: 'https://github.com/mazwiibaxolele/ecommerce-funnel-analysis-bigquery',
+    image: 'images/proj-ecommerce.png',
+    tag: 'BigQuery SQL',
+    result: '~17% conversion · ~80% checkout',
+  },
+  {
+    id: 3,
+    title: 'Predictive Poisson Model — 2026 FIFA World Cup',
+    summary: 'Built a weighted Poisson regression GLM in Python (statsmodels & SciPy) on 3,092 historical international matches to simulate all 104 fixtures of the 48-team 2026 World Cup — predicting scores, corners, cards, and the knockout bracket (32 upvotes on DataCamp DataLab).',
+    tools: ['Python', 'Pandas', 'NumPy', 'statsmodels', 'SciPy', 'Poisson GLM'],
+    problem: 'DataCamp\'s 2026 FIFA World Cup competition challenged entrants to predict every match of the expanded 48-team, 104-fixture tournament — not only scores and knockout winners, but also corners, yellow cards, red cards, and penalties.',
+    approach: 'Loaded and standardised 3,092 historical international matches (5,832 team-match training rows across 216 national teams) in Pandas and NumPy. Fitted a weighted Poisson regression GLM in statsmodels using tournament-importance weights, exponential time decay (exp(-days/540)), and host-nation advantage for USA, Canada, and Mexico, then used a 9×9 SciPy Poisson PMF grid to forecast scores alongside 48-team corner and card profiles and full group-to-final bracket logic.',
+    outcome: 'Simulated all 72 group-stage games and 32 knockout fixtures cleanly with every submission validation check passing — forecasting Spain to beat England 1–0 in the Final. Published on DataCamp DataLab with 32 community upvotes.',
+    github: 'https://github.com/mazwiibaxolele/fifa-world-cup-2026-ml-prediction',
+    appLink: 'https://www.datacamp.com/datalab/w/04ca8357-c1f5-4eda-a47b-eb28b665f25e',
+    appLabel: 'View DataLab Notebook',
+    image: 'images/proj-fifa.png',
+    tag: 'Statistical ML',
+    result: '104 matches simulated · 32 upvotes',
+  },
+  {
+    id: 4,
     title: 'Marketing Funnel Conversion Analysis',
-    summary: 'Analysed a bank marketing campaign to identify where in the funnel leads were being lost and which channels converted best.',
+    summary: 'Analysed a bank marketing campaign in MySQL and Power BI to see where leads were dropping off and which channels brought the best conversions.',
     tools: ['MySQL', 'Power BI', 'Excel'],
-    problem: 'A bank\'s marketing team was running campaigns without insight into where leads were dropping off in the funnel. Budget was being spent across channels without knowing which ones drove actual conversions.',
-    approach: 'Analysed campaign data using MySQL to segment leads by stage, channel, and outcome. Built conversion rate calculations at each funnel stage. Designed a Power BI dashboard to give the marketing team a live view of performance by channel and campaign type.',
-    outcome: 'Identified the funnel stages with highest drop-off rates and the specific channels that produced the best conversion rates, enabling data-informed budget reallocation.',
+    problem: 'A bank marketing team was running campaigns across channels without a clear picture of where leads dropped off or which channels actually converted.',
+    approach: 'Queried campaign data in MySQL to group leads by stage, channel, and outcome, calculated stage conversion rates, and built a Power BI dashboard showing performance by channel and campaign type.',
+    outcome: 'Pinpointed an 88.73% funnel drop-off and highlighted the channels that converted best, making it clear where marketing spend was working and where it was being wasted.',
     github: 'https://github.com/mazwiibaxolele/Bank-Marketing-Campaign-Analysis',
     image: 'images/proj-bank.png',
     tag: 'Data analysis',
     result: '88.73% funnel drop-off found',
   },
   {
-    id: 3,
+    id: 5,
     title: 'Business Sales Analytics Dashboard',
-    summary: 'Built an interactive Power BI dashboard revealing revenue and profit trends across products, regions, and customer segments for a retail business.',
+    summary: 'Built an interactive Power BI dashboard tracking $2.30M in retail sales across products, regions, and customer segments so managers could spot margin drivers quickly.',
     tools: ['Power BI', 'Power Query', 'DAX', 'Excel'],
-    problem: 'A retail business lacked a consolidated view of its sales performance. Revenue and profit data existed in spreadsheets but weren\'t structured for decision-making.',
-    approach: 'Ingested and transformed the raw Excel data using Power Query. Built a relational data model and wrote DAX measures for revenue, profit margin, YoY growth, and segment performance. Designed an interactive dashboard with slicers for region, product, and time period.',
-    outcome: 'Delivered a single-view dashboard that revealed which product categories and regions were underperforming and where the highest margins were being generated.',
+    problem: 'A retail business had sales and profit numbers spread across Excel spreadsheets, making it hard to see which products, segments, and regions were pulling weight.',
+    approach: 'Cleaned and reshaped the raw Excel data in Power Query, built a proper data model, wrote DAX measures for revenue, profit margin, and year-on-year growth, and designed an interactive Power BI view with region, product, and date filters.',
+    outcome: 'Pulled $2.30M in sales into one clear dashboard showing which categories and regions were falling behind and where the strongest margins came from.',
     github: 'https://github.com/mazwiibaxolele/Sales-Performance-Analytics',
     image: 'images/proj-sales.png',
     tag: 'BI dashboard',
@@ -45,69 +73,64 @@ const PROJECTS = [
   }
 ];
 
+const VISIBLE_PROJECTS_COUNT = 3;
+
 const EXPERIENCES = [
   {
-    role: 'Mentor',
+    role: 'Peer Mentor',
     org: 'WITS School of Construction Economics and Management',
     period: 'Apr 2026 - Oct 2026',
-    desc: 'Mentoring students within the Construction Economics and Management faculty at Wits, supporting their academic development and professional preparation.',
+    desc: 'Guided first- and second-year construction students through weekly mentoring sessions, helping them stay on top of quantities, specifications, construction economics, and exam prep.',
     skills: ['Mentoring', 'Academic Support', 'Construction Economics']
   },
   {
-    role: 'Quantities and Specification || Tutor',
+    role: 'Quantities and Specifications II Tutor',
     org: 'ASAQS',
     period: 'Feb 2026 - Jun 2026',
-    desc: 'Tutoring students in quantities and specification as part of the ASAQS programme, helping candidates develop technical proficiency in core surveying competencies.',
-    skills: ['Quantity Surveying', 'Specification', 'Teaching']
+    desc: 'Tutored undergraduate students on Bill of Quantities preparation, measurement principles, and SANS standards, and put together practice exercises for pricing and specification work.',
+    skills: ['Quantity Surveying', 'BOQ & SANS', 'Tutoring']
   },
   {
-    role: 'Subcom (Treasurer) | Wits',
+    role: 'Treasurer & Member (Wits Novus Subcommittee)',
     org: 'The Chartered Institute of Building (CIOB)',
     period: 'Feb 2025 - Nov 2025',
-    desc: 'Served as Treasurer of the CIOB Africa Novus Subcommittee at Wits, responsible for managing finances, tracking expenditure, and supporting financial planning of student chapter activities. Developed financial accountability and organisational discipline.',
+    desc: 'Managed subcommittee budgets, tracked spending, and handled financial reporting for CIOB student chapter activities at Wits.',
     skills: ['Budget Tracking', 'Financial Reporting', 'Leadership']
   },
   {
-    role: 'Member',
-    org: 'The Chartered Institute of Building (CIOB)',
-    period: 'Feb 2025 - Oct 2025',
-    desc: 'As part of being the CIOB Africa Novus Subcommittee Treasurer at Wits, I got the opportunity to be a CIOB member.',
-    skills: ['Professional Institution', 'Networking']
-  },
-  {
-    role: 'Soup Kitchen (Volunteer-WCCO)',
+    role: 'Soup Kitchen Volunteer (WCCO)',
     org: 'University of the Witwatersrand',
     period: 'Feb 2025 - Oct 2025',
-    desc: 'Volunteered with the Wits Community Citizenship Organisation, contributing to food preparation and distribution at a campus soup kitchen. Developed teamwork, reliability, and a practical commitment to community service.',
+    desc: 'Helped prepare and hand out meals at the campus soup kitchen with the Wits Community Citizenship Organisation.',
     skills: ['Community Service', 'Teamwork', 'Reliability']
   },
   {
-    role: 'Marketing Team (EBESC-subcomm)',
+    role: 'Marketing Team (EBESC Subcommittee)',
     org: 'University of the Witwatersrand',
     period: 'Feb 2025 - Oct 2025',
-    desc: 'Contributed to the marketing and communications work of the Engineering and Built Environment Student Council subcommittee. Supported content creation, event promotion, and outreach activities.',
-    skills: ['Marketing', 'Communications', 'Content Creation']
+    desc: 'Helped with student communications, content, and event promotion across the School of Construction Economics and Management.',
+    skills: ['Communications', 'Event Promotion', 'Teamwork']
   },
   {
-    role: 'Mentor (CEM)',
+    role: 'Peer Mentor (CEM)',
     org: 'WITS School of Construction Economics and Management',
     period: 'Feb 2025 - Oct 2025',
-    desc: 'Mentoring students within the faculty, supporting their academic development.',
+    desc: 'Supported junior construction students with academic mentoring, study habits, and group workshops during the academic year.',
     skills: ['Mentoring', 'Academic Support']
   },
   {
     role: 'Student Intern',
-    org: 'AZRA DEVELOPMENTS',
+    org: 'AZRA Developments',
     period: 'Jun 2025 - Jul 2025',
-    desc: 'Supported on-site delivery of roadworks and retaining walls. Conducted manual and GNSS-based surveying, assisted with trench preparation and traffic accommodation. Documented construction process on LinkedIn.',
-    skills: ['Surveying', 'Trench Prep', 'Traffic Accommodation']
+    desc: 'Worked on active roadworks and retaining wall sites in Johannesburg, checking site work against technical drawings, doing manual and GNSS surveying, and helping with trench prep and traffic safety.',
+    skills: ['GNSS Surveying', 'Construction Drawings', 'Site Delivery']
   },
   {
     role: 'Student Intern',
     org: 'Priotech Projects',
     period: 'Jun 2024',
-    desc: 'Assisted with project coordination, progress tracking, and reporting. Supported preparation of documentation and daily summaries. Gained exposure to planning, risk considerations, and decision-making processes.',
-    skills: ['Project Coordination', 'Progress Tracking', 'Documentation']
+    desc: 'Assisted with project coordination, progress tracking, documentation, and daily site reports in Northam, seeing first-hand how site planning and risk are managed.',
+    skills: ['Project Coordination', 'Progress Tracking', 'Site Reporting']
   }
 ];
 
@@ -436,18 +459,21 @@ function initCarousel() {
    RENDER: PROJECTS
 ───────────────────────────────────────────────────── */
 function renderProjects() {
-  // Projects List on Projects Page
+  // Top 3 visible by default; remaining projects toggle via "Show more"
   const list = qs('#projects-list');
+  const moreWrap = qs('#projects-more-wrap');
   if(!list) return;
   
   list.innerHTML = '';
-  PROJECTS.forEach(proj => {
+  let expanded = false;
+
+  PROJECTS.forEach((proj, idx) => {
     const media = createEl('div', { className: 'proj-media' },
       createEl('img', {
         src: proj.image,
         alt: `${proj.title} preview`,
         className: 'proj-thumb',
-        loading: 'lazy',
+        loading: idx < VISIBLE_PROJECTS_COUNT ? 'eager' : 'lazy',
       }),
       proj.tag ? createEl('span', { className: 'proj-tag' }, proj.tag) : null
     );
@@ -467,8 +493,9 @@ function renderProjects() {
       createSkillTags(proj.tools)
     );
 
+    const isExtra = idx >= VISIBLE_PROJECTS_COUNT;
     const el = createEl('article', {
-      className: 'project-item reveal',
+      className: isExtra ? 'project-item reveal is-hidden-project' : 'project-item reveal',
       role: 'button',
       tabindex: '0',
       'aria-label': `View ${proj.title}`,
@@ -482,6 +509,35 @@ function renderProjects() {
     });
     list.appendChild(el);
   });
+
+  if (moreWrap) {
+    moreWrap.innerHTML = '';
+    const extraCount = PROJECTS.length - VISIBLE_PROJECTS_COUNT;
+    if (extraCount > 0) {
+      const btn = createEl('button', {
+        type: 'button',
+        className: 'btn-show-more',
+        'aria-expanded': 'false',
+      }, `Show more projects (${extraCount})`);
+
+      btn.addEventListener('click', () => {
+        expanded = !expanded;
+        const extras = qsa('.project-item', list).slice(VISIBLE_PROJECTS_COUNT);
+        extras.forEach((card, i) => {
+          card.classList.toggle('is-hidden-project', !expanded);
+          if (expanded) {
+            requestAnimationFrame(() => {
+              setTimeout(() => card.classList.add('is-visible'), i * 60);
+            });
+          }
+        });
+        btn.setAttribute('aria-expanded', String(expanded));
+        btn.textContent = expanded ? 'Show fewer projects' : `Show more projects (${extraCount})`;
+      });
+
+      moreWrap.appendChild(btn);
+    }
+  }
 }
 
 /* ─────────────────────────────────────────────────────
@@ -598,8 +654,9 @@ function openProject(id) {
     <p class="pd-desc">${proj.outcome}</p>
     
     <div class="pd-links">
-      ${proj.appLink ? `<a href="${proj.appLink}" target="_blank" rel="noopener noreferrer" class="btn-primary">View Live App</a>` : ''}
       ${proj.github ? `<a href="${proj.github}" target="_blank" rel="noopener noreferrer" class="btn-primary">View GitHub</a>` : ''}
+      ${proj.appLink ? `<a href="${proj.appLink}" target="_blank" rel="noopener noreferrer" class="btn-show-more">${proj.appLabel || 'View Live App'}</a>` : ''}
+      ${proj.note ? `<p class="pd-note">${proj.note}</p>` : ''}
     </div>
   `;
 

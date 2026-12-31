@@ -1,55 +1,38 @@
 # Baxolele Mazwi | Personal Portfolio
 
-![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen.svg?style=flat-square)
-![Vanilla JS](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)
+Live site: [https://mazwiibaxolele.github.io/mazwi-portfolio/](https://mazwiibaxolele.github.io/mazwi-portfolio/)
 
-> A deeply minimal, high-performance personal portfolio built to showcase the intersection of **Construction Management** and **Data Engineering & Analytics**.
+Personal portfolio for Baxolele Mazwi — Wits BSc Construction Studies graduand (Dec 2026) accepted into the 2027 Wits Postgraduate Diploma in Science (Data Science).
 
-## Live Site
-**Check it out here:** [https://mazwiibaxolele.github.io/mazwi-portfolio/](https://mazwiibaxolele.github.io/mazwi-portfolio/)
+## What's Inside
+- **Home:** Intro, downloadable CV, and Moments photo carousel.
+- **About:** Background story, Wits education, technical skills (Python, SQL, Power BI, and built-environment tools), and experience timeline.
+- **Projects:** Top 3 featured projects visible upfront (Telco Customer Churn Analysis, E-Commerce Funnel & Revenue Analysis in BigQuery, and FIFA World Cup 2026 ML Prediction Model) with additional projects under a **Show more** toggle and full modal write-ups.
+- **Certifications:** Verified links and credential IDs (DataCamp, IBM, Microsoft, ALX Africa, Wits Civic Leadership, WinQS).
+- **Contact:** Direct links, downloadable CV, and Cover Letter PDF.
 
-## About This Repository
-This repository contains the source code for my personal portfolio. The site was built completely from scratch without heavy frameworks to ensure maximum performance, clean code, and a bespoke user experience. 
+## Stack & Structure
+Built with plain HTML, CSS, and vanilla JavaScript with self-hosted Inter fonts, dark/light themes, strict CSP headers, and zero external dependencies.
 
-The core philosophy behind this project was **"bridging the gap."** The construction industry is brilliant at executing complex builds but often struggles with data (tracking, predicting, and optimizing). This portfolio serves as a digital resume and project showcase of how I use Data Analytics to build smarter systems for physical infrastructure.
-
-## Key Technical Features
-* **Dynamic Data Rendering:** All projects, experiences, and certifications are stored as JavaScript objects in `script.js` and rendered dynamically into the DOM, making future updates seamless.
-* **Custom Interaction Logic:** Hand-rolled logic for tabbed navigation, interactive modals, and certification dropdowns.
-* **Scroll Animations:** Integrated `IntersectionObserver` for performant, fluid scroll-reveal animations, with full `prefers-reduced-motion` support.
-* **Responsive & Adaptive:** Fully responsive layout with mobile-first media queries and a sleek dark theme.
-* **Zero Dependencies:** Built strictly with Vanilla HTML5, CSS3, and ES6 JavaScript. Fonts are self-hosted — no third-party requests except the TikTok embeds.
-* **Hardened by Default:** Strict Content Security Policy, referrer policy, and accessible keyboard navigation (skip link, focus management, ARIA states).
-
-## Project Structure
 ```text
 mazwi-portfolio/
-├── index.html          # Main HTML structure
-├── 404.html            # Custom not-found page for GitHub Pages
-├── styles.css          # Design system, theme variables, responsive layout, and mobile nav
-├── script.js           # Core logic, animations, and data source
-├── documents/          # Downloadable assets (CV, Cover Letter)
+├── index.html          # Main structure and sections
+├── 404.html            # Custom GitHub Pages 404 page
+├── styles.css          # Theme variables, layout, and responsive styles
+├── script.js           # Projects, timeline, certifications, carousel, and modal logic
+├── documents/          # Downloadable CV, Cover Letter, and Wits Civic Leadership transcript
 ├── fonts/              # Self-hosted Inter variable font (woff2)
-└── images/             # Optimised project and profile images
+└── images/             # Profile photo, Moments gallery, and project previews
 ```
 
-## How to Run Locally
-Because this project uses pure Vanilla JS/HTML/CSS, no build step or package manager is required.
+## Run Locally
+```bash
+git clone https://github.com/mazwiibaxolele/mazwi-portfolio.git
+cd mazwi-portfolio
+python3 -m http.server 8000
+```
+Open `http://localhost:8000` in your browser.
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/mazwiibaxolele/mazwi-portfolio.git
-   ```
-2. Open the directory in your preferred code editor (e.g., VS Code).
-3. Start a local server (if using VS Code, use the **Live Server** extension).
-4. Navigate to `http://localhost:5500`.
-
-## Connect With Me
-* **LinkedIn:** [Baxolele Mazwi](https://www.linkedin.com/in/baxolele-mazwi-9b2322267)
-* **Email:** [mazwiibaxolele@gmail.com](mailto:mazwiibaxolele@gmail.com)
-
-## License
-Released under the [MIT License](LICENSE). Personal content (images, documents, and text) remains © Baxolele Mazwi.
+## Connect
+- LinkedIn: [linkedin.com/in/baxolele-mazwi-9b2322267](https://www.linkedin.com/in/baxolele-mazwi-9b2322267)
+- Email: [mazwiibaxolele@gmail.com](mailto:mazwiibaxolele@gmail.com)

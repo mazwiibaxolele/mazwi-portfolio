@@ -1226,6 +1226,41 @@ button:focus-visible,
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }
 .project-item .tl-skills { margin-top: 2px; }
+.project-item.is-hidden-project { display: none; }
+
+.projects-more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.btn-show-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 22px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-show-more:hover {
+  background: var(--bg-tertiary);
+  border-color: var(--border-hover);
+  transform: translateY(-1px);
+}
+
+.pd-note {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+  align-self: center;
+}
 
 /* Cards: about / education / skills / certs elevation */
 .about-story, .about-education, .about-skills { border-radius: var(--radius); box-shadow: var(--shadow-sm); }
